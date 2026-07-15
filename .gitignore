@@ -1,0 +1,10 @@
+# Obsidian — estado efêmero por dispositivo
+.obsidian/workspace*
+.obsidian/cache
+# binários de plugins não são versionados (instalar pelo catálogo oficial)
+.obsidian/plugins/*/main.js
+.obsidian/plugins/*/styles.css
+.obsidian/plugins/*/manifest.json
+.trash/
+.DS_Store
+Thumbs.db

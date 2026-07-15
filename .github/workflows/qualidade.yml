@@ -1,0 +1,12 @@
+name: qualidade
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: brainctl validate (links + frontmatter + segredos)
+        run: python3 system/bin/brainctl.py validate

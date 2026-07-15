@@ -1,0 +1,12 @@
+# Configuração canônica deste cérebro — agentes devem ler este arquivo
+# em vez de assumir caminhos fixos. A pasta-raiz é ONDE ESTE ARQUIVO ESTÁ.
+schema_version: 1
+perfil: pessoal                 # trabalho | pessoal
+timezone: America/Sao_Paulo      # ajuste para o seu fuso
+git:
+  sync: fetch-ff-only            # estratégia de leitura; escrita via manifesto explícito
+  push_direto_main: humano-e-agente-autorizado   # endurecer p/ "pr-obrigatoria" em uso multiagente/equipe
+classificacao_padrao: interno    # publico | interno | confidencial | restrito
+manuais:
+  agente: CLAUDE.md              # manual principal (Codex: ver AGENTS.md)
+  humano: INICIO.md

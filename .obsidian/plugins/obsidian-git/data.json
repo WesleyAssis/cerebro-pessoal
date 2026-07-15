@@ -1,0 +1,14 @@
+{
+ "autoPullOnBoot": true,
+ "autoPullInterval": 10,
+ "autoSaveInterval": 0,
+ "autoPushInterval": 0,
+ "differentIntervalCommitAndPush": false,
+ "pullBeforePush": true,
+ "disablePush": true,
+ "syncMethod": "rebase",
+ "autoCommitOnlyStaged": true,
+ "showStatusBar": true,
+ "changedFilesInStatusBar": true,
+ "refreshSourceControl": true
+}
